@@ -20,6 +20,26 @@ V-Track is a modern, web-based Visitor Management System (VMS) designed to repla
 *   **Database**: MySQL
 *   **Authentication**: PHP Sessions & Password Hashing
 
+## ⚙️ Configuration Details
+
+### Database Settings (`db_connect.php`)
+*   **Host**: `localhost`
+*   **Database**: `visitor_system`
+*   **Username**: `root`
+*   **Password**: *(Blank)*
+*   **Driver**: PDO (MySQL)
+
+### System Intervals (`assets/js/main.js`)
+*   **Overstay Check**: Every 60 seconds
+*   **Dashboard Auto-Refresh**: Every 30 seconds
+*   **Alerts Check**: Every 30 seconds
+
+### Default User Configuration
+The `seed_users.php` script initializes the following accounts (Password for all: `1234`):
+1.  **Receptionist** (`reception`)
+2.  **Security** (`security`)
+3.  **Admin** (`admin`)
+
 ## 📝 Installation Guide
 
 Follow these steps to set up the project locally:
@@ -38,7 +58,7 @@ cd v-track
 ### Step 2: Move to Server Directory
 Copy the `v-track` folder to your server's root directory:
 *   **XAMPP**: `C:\xampp\htdocs\`
-*   **WAMP**: `C:\wamp64\www\`
+
 
 ### Step 3: Database Setup
 1.  Open **phpMyAdmin** (usually at `http://localhost/phpmyadmin`).
