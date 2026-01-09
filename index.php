@@ -1,5 +1,17 @@
 <?php
 require_once 'auth.php';
+
+// Smart Routing: Redirect based on role if not a receptionist
+if ($_SESSION['role'] === 'security') {
+    header("Location: dashboard.php");
+    exit();
+}
+if ($_SESSION['role'] === 'admin') {
+    header("Location: reports.php");
+    exit();
+}
+
+// Only Receptionists stay on this page
 requireRole(['receptionist']);
 ?>
 <!DOCTYPE html>
