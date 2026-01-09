@@ -49,9 +49,9 @@ Follow these steps to set up the project locally:
 *   **Git** installed on your machine.
 
 ### Step 1: Clone the Repository
-Open your terminal or command prompt and run:
+Open your terminal or command prompt and run (ensure the folder is named `v-track`):
 ```bash
-git clone <your-repo-url-here>
+git clone https://github.com/Dhanush127528/v-track.git v-track
 cd v-track
 ```
 
@@ -78,11 +78,15 @@ To log in, you need to create the default users with hashed passwords.
     ```
 2.  You should see a success message confirming users have been created.
 
-### Step 5: Start the Project
-1.  Ensure **Apache** and **MySQL** are running in your XAMPP/WAMP Control Panel.
-2.  Open your web browser (Chrome/Edge/Firefox).
-3.  Go to: `http://localhost/v-track/login.php`
-4.  You will be redirected to the Login Page (or Splash Screen).
+### Step 5: Start & Test Real-Time Features
+To experience the real-time updates (e.g., Reception adding a visitor -> Security seeing it instantly), you must simulate different users. **Do not use tabs in the same browser**, as they share the same login session.
+
+1.  **Browser 1 (Reception)**: Open Chrome/Edge.
+    *   URL: `http://localhost/v-track/index.php` (Login as `reception`)
+2.  **Browser 2 (Security)**: Open a **Different Browser** or **Guest Mode**.
+    *   URL: `http://localhost/v-track/login.php` (Login as `security`)
+3.  **Browser 3 (Admin)**: Open **Incognito/Private Window**.
+    *   URL: `http://localhost/v-track/login.php` (Login as `admin`)
 
 ## 🔐 Default Login Credentials
 
