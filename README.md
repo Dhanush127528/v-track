@@ -1,4 +1,4 @@
-# V-Track: Intelligent Visitor Management System
+# V-Track: Smart Office Visitor Log & Security Alert System
 
 V-Track is a modern, web-based Visitor Management System (VMS) designed to replace traditional paper logbooks. It features real-time monitoring, overstay alerts, and role-based access control to enhance workplace security.
 
