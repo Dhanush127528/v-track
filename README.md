@@ -78,6 +78,12 @@ To log in, you need to create the default users with hashed passwords.
     ```
 2.  You should see a success message confirming users have been created.
 
+### Step 5: Start the Project
+1.  Ensure **Apache** and **MySQL** are running in your XAMPP/WAMP Control Panel.
+2.  Open your web browser (Chrome/Edge/Firefox).
+3.  Go to: `http://localhost/v-track`
+4.  You will be redirected to the Login Page (or Splash Screen).
+
 ## 🔐 Default Login Credentials
 
 Use these accounts to test the different roles:
